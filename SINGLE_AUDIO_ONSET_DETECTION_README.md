@@ -41,6 +41,10 @@ The example script will automatically activate the correct conda environment.
 - `--input_audio`: Input audio file path (required)
 - `--output_dir`: Output directory (optional, default: ./transcription_results)
 
+The per-stem detection hyper-parameters (`DETECTION_PARAMS`) can be re-tuned
+for any dataset with onset annotations via `tune_onset_detection.py`
+(Optuna search over threshold / min-separation / band cutoffs).
+
 ## Input Requirements
 
 The input audio file path must follow this structure:

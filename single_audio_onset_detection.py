@@ -35,7 +35,7 @@ STEM_MAPPING = {
     'cymbals': 'Cymbals'
 }
 
-# Best parameters
+# Detection parameters (can be obtained with tune_onset_detection.py; see its --help)
 DETECTION_PARAMS = {
     'kick': {
         'threshold': 0.7123620356542087,
