@@ -190,7 +190,9 @@ Output transcripts are saved as `.txt`, one onset per line:
 
 # Checkpoint release
 
-All the model checkpoints will be released upon acceptance.
+You can download the pretrained checkpoint from Hugging Face:
+
+👉 **https://huggingface.co/ddman1101/Separate-and-Detect**
 
 # Demo page
 
