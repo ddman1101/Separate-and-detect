@@ -199,7 +199,23 @@ Output transcripts are saved as `.txt`, one onset per line:
 
 # Checkpoint release
 
-It will release soon ...
+[![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Separate--and--Detect-yellow)](https://huggingface.co/ddman1101/Separate-and-Detect)
+
+The model checkpoint (`msgld_obtb.ckpt`, MSG-LD with onset + timbre auxiliary branches) is available at:
+
+https://huggingface.co/ddman1101/Separate-and-Detect
+
+```bash
+# Hugging Face CLI
+huggingface-cli download ddman1101/Separate-and-Detect msgld_obtb.ckpt --local-dir checkpoints/
+
+# or direct download
+wget https://huggingface.co/ddman1101/Separate-and-Detect/resolve/main/msgld_obtb.ckpt -P checkpoints/
+```
+
+After downloading, point `trainer.resume_from_checkpoint` in the inference configs
+(`config/MSG-LD/integrated_musicldm_*_inference.yaml`) to the downloaded `.ckpt` path.
+The frozen VAE / HiFi-GAN components are downloaded separately (see *Training MSG-LD* above).
 
 # Demo page
 
