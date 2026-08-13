@@ -201,15 +201,19 @@ Output transcripts are saved as `.txt`, one onset per line:
 
 [![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Separate--and--Detect-yellow)](https://huggingface.co/ddman1101/Separate-and-Detect)
 
-The model checkpoint (`msgld_obtb.ckpt`, MSG-LD with onset + timbre auxiliary branches) is available at:
+The model checkpoints are available at:
 
 https://huggingface.co/ddman1101/Separate-and-Detect
 
+- `msgld_ob.ckpt` — MSG-LD with the onset auxiliary branch (+OB)
+- `msgld_obtb.ckpt` — MSG-LD with onset + timbre auxiliary branches (+OB+TB)
+
 ```bash
 # Hugging Face CLI
-huggingface-cli download ddman1101/Separate-and-Detect msgld_obtb.ckpt --local-dir checkpoints/
+huggingface-cli download ddman1101/Separate-and-Detect msgld_ob.ckpt msgld_obtb.ckpt --local-dir checkpoints/
 
 # or direct download
+wget https://huggingface.co/ddman1101/Separate-and-Detect/resolve/main/msgld_ob.ckpt -P checkpoints/
 wget https://huggingface.co/ddman1101/Separate-and-Detect/resolve/main/msgld_obtb.ckpt -P checkpoints/
 ```
 
